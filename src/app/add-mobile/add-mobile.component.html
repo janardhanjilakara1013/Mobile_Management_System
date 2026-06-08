@@ -1,0 +1,43 @@
+<div class="container mt-4 add-mobile-page">
+  <div class="page-header mb-4">
+    <h2>Add Mobile</h2>
+    <p>Enter the details to add a new mobile device to your inventory.</p>
+  </div>
+
+  <div *ngIf="successMessage" class="alert alert-success fade-message">
+    {{ successMessage }}
+  </div>
+  <div *ngIf="error" class="alert alert-danger fade-message">
+    {{ error }}
+  </div>
+
+  <div class="row">
+    <div class="col-md-6 mx-auto">
+      <div class="card add-mobile-card">
+        <div class="card-body">
+          <h5 class="card-title">Add New Mobile</h5>
+          <form (ngSubmit)="addMobile()">
+            <div class="mb-3 form-group">
+              <label class="form-label">Name</label>
+              <input class="form-control" name="name" [(ngModel)]="mobileForm.name" required />
+            </div>
+            <div class="mb-3 form-group">
+              <label class="form-label">Price</label>
+              <input type="number" class="form-control" name="price" [(ngModel)]="mobileForm.price" required />
+            </div>
+            <div class="mb-3 form-group">
+              <label class="form-label">RAM</label>
+              <input class="form-control" name="ram" [(ngModel)]="mobileForm.ram" required />
+            </div>
+            <div class="mb-3 form-group">
+              <label class="form-label">Storage</label>
+              <input class="form-control" name="storage" [(ngModel)]="mobileForm.storage" required />
+            </div>
+            <button type="submit" class="btn submit-btn" [disabled]="isSaving">{{ isSaving ? 'Saving...' : 'Save' }}</button>
+          </form>
+          <div *ngIf="error" class="alert alert-danger mt-3">{{ error }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,128 @@
+.add-mobile-page {
+  animation: fadeInUp 0.7s ease both;
+}
+
+.page-header {
+  text-align: center;
+  color: #1ec16a;
+  margin-top: -10px;
+  animation: headerFade 0.9s ease both;
+}
+
+.page-header h2 {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+  animation: titlePulse 2.4s ease-in-out infinite alternate;
+}
+
+.page-header p {
+  color: #41df43;
+  margin-bottom: 1.5rem;
+  animation: subtextFloat 2.6s ease-in-out infinite alternate;
+}
+
+.add-mobile-card {
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(10, 30, 70, 0.12);
+  overflow: hidden;
+  border: none;
+  background: linear-gradient(180deg, #f7fbff 0%, #ffffff 100%);
+}
+
+.card-body {
+  padding: 2rem;
+}
+
+.card-title {
+  color: #0d2b57;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.03em;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #3b4f78;
+}
+
+.form-control {
+  border-radius: 12px;
+  border: 1px solid #d4dce6;
+  background: #fafbff;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-control:focus {
+  border-color: #5278d4;
+  box-shadow: 0 0 0 0.2rem rgba(82, 120, 212, 0.18);
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #3c76f2, #00b1ff);
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 2rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  margin-left: 175px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+}
+
+.alert {
+  border-radius: 12px;
+}
+
+.fade-message {
+  animation: fadeMessage 0.4s ease both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes headerFade {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes titlePulse {
+  from {
+    text-shadow: 0 0 0 rgba(30, 193, 106, 0.6);
+    transform: scale(1);
+  }
+  to {
+    text-shadow: 0 0 22px rgba(30, 193, 106, 0.3);
+    transform: scale(1.01);
+  }
+}
+
+@keyframes subtextFloat {
+  from {
+    opacity: 0.9;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-4px);
+  }
+}
